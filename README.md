@@ -17,7 +17,6 @@
 ## Overview
 
 Legend has it that, many years ago, a Polish engineer designed an unusual tube equalizer and named it after herself.
-
 Some swear they have heard it. Others insist she never existed.
 
 This is **LINA**.
